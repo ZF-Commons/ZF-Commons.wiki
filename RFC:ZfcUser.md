@@ -23,7 +23,7 @@ The existing ZfcUser module would continue to exist in an unmaintained state.
 
 It's proposed that the current ZfcUser (and it's dependencies) are "released" as a 1.0.0 tag with only existing pull requests that fix bugs merged. Existing pull requests that extend functionality are refused with the explanation that the project is being "mothballed", and inviting the contributors to apply the functionality to the new project. Existing users of ZfcUser will be encouraged to restrict their version to 1.0.* using Composer (or similar dependency managers).
 
-## "ZfcUser2"
+## ZfcUser2
 
 The new module would be split into many more modules to allow any user to only install and maintain the code the actually need to re-use. The base module (ZfcUser) should consist only of interfaces, services, and any required assets (chain adapter, hashing strategies, controller, etc).
 
@@ -36,6 +36,8 @@ An example of the extension modules we imagine being supplied at launch are:
 * ZfcUserSocial: Provides the ability to register and login via 3rd party websites (Facebook, Twitter etc).
 * ZfcUserForgotPassword: Allows a user to send a link to their email to reset a forgotten password.
 
-### Comments Exceptionally Welcome
+## Comments
+
+[Click here](https://github.com/ZF-Commons/ZF-Commons/issues/1) to view comments and discussion for this RFC.
 
 ### FIN
