@@ -36,6 +36,10 @@ An example of the extension modules we imagine being supplied at launch are:
 * ZfcUserSocial: Provides the ability to register and login via 3rd party websites (Facebook, Twitter etc).
 * ZfcUserForgotPassword: Allows a user to send a link to their email to reset a forgotten password.
 
+## Votes
+
+Kyle Spraggs: +1
+
 ## Comments
 
 [Click here](https://github.com/ZF-Commons/ZF-Commons/issues/1) to view comments and discussion for this RFC.
