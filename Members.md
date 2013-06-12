@@ -1,10 +1,10 @@
 ## Introduction
 
-(insert something about ZF-Commons being a community-ran organization and everyone is welcome to join, contribute, provide feedback, etc... it should be very clear that it's not some exclusive "club".)
+ZF-Commons is a community ran organization and everyone is invited to join, contribute, provide feedback, etc. ZF-Commons is ran *by contributing members of the communit* and is not an exclusive club. If you want to become a member of ZF-Commons start contributing today!
 
 ## Demotion
 
-In order to combat stagnation members can be demoted if they are inactive for long periods of time. (insert requirements for demotion).
+In order to combat stagnation members can be demoted if they are inactive for long periods of time. Members that are inactive for prolonged periods without notifying other members risk being demoted. Prior to being demoted you will be contacted by one of the voting members. Being unavailable (Twitter, email, IRC, etc.) after this point will cause you to be demoted.
 
 ## Roles
 
@@ -12,9 +12,9 @@ During the last year, ZF-Commons has become rather stale. Due to this, we've dec
 
 ### Advisory Members
 
-Advisory members are members that are ...
+Advisory members are members that are well-known in the community and not necessarily voters or maintainers but are generally willing to offer sound advice. In short, they're members that the community can look too for support or guidance.
 
-Currently advisory member(s):
+Current advisory member(s):
 
 * [Matthew Weier O'Phinney](https://github.com/weierophinney)
 
@@ -24,12 +24,10 @@ Voting members are just maintainers, but with the additional responsibility of v
 
 Current voting members are:
 
-* [Rob Allen](https://github.com/akrabat)
-* [Ryan Mauger](https://github.com/Bittarman)
-* [Ben Scholzen](https://github.com/DASPRiD)
-* [Evan Coury](https://github.com/EvanDotPro)
 * [Kyle Spraggs](https://github.com/SpiffyJr)
-* [Artur Bodera](https://github.com/Thinkscape)
+* [Rob Allen](https://github.com/akrabat)
+* [Evan Coury](https://github.com/EvanDotPro)
+* [Gary Hockin](https://github.com/Spabby)
 
 ### Maintainers
 
@@ -37,7 +35,7 @@ Maintainers are those who who actively submit, merge, and review pull requests. 
 
 Maintainers are elected based on majority vote from voting members.
 
-Currently advisory member(s):
+Current maintainers member(s):
 
 ### Contributors
 
