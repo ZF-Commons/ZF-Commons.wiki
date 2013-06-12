@@ -39,5 +39,3 @@ An example of the extension modules we imagine being supplied at launch are:
 ## Comments
 
 [Click here](https://github.com/ZF-Commons/ZF-Commons/issues/1) to view comments and discussion for this RFC.
-
-### FIN
