@@ -46,4 +46,4 @@ RFC Author(s): [Your Name](https://github.com/YourGithubProfile)
 2. Fill in the issue number in the link below (replace the # with the issue number)
 -->
 
-[Click here](https://github.com/ZF-Commons/RFC/issues/#) to view comments and discussion for this RFC.
+[Click here](https://github.com/ZF-Commons/ZF-Commons/issues/#) to view comments and discussion for this RFC.
