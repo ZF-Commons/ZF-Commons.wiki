@@ -1,8 +1,14 @@
+## Introduction
+
+(insert something about ZF-Commons being a community-ran organization and everyone is welcome to join, contribute, provide feedback, etc... it should be very clear that it's not some exclusive "club".)
+
+## Demotion
+
+(insert something about being inactive dropping your role)
+
 ## Roles
 
 During the last year, ZF-Commons has become rather stale. Due to this, we've decided to implement some specific roles to help keep the ZF-Commons modules well-maintained.
-
-(insert something about ZF-Commons being a community-ran organization and everyone is welcome to join, contribute, provide feedback, etc... it should be very clear that it's not some exclusive "club".)
 
 ### Advisory Members
 
