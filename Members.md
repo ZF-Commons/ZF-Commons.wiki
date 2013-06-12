@@ -37,6 +37,8 @@ Maintainers are those who who actively submit, merge, and review pull requests. 
 
 Maintainers are elected based on majority vote from voting members.
 
+Currently advisory member(s):
+
 ### Contributors
 
 ZF-Commons is 100% open.
