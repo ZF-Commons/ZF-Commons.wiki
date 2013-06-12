@@ -1,6 +1,6 @@
 ## Introduction
 
-ZF-Commons is a community ran organization and everyone is invited to join, contribute, provide feedback, etc. ZF-Commons is ran *by contributing members of the communit* and is not an exclusive club. If you want to become a member of ZF-Commons start contributing today!
+ZF-Commons is a community ran organization and everyone is invited to join, contribute, provide feedback, etc. ZF-Commons is ran *by contributing members of the community* and is not an exclusive club. If you want to become a member of ZF-Commons start contributing today!
 
 ## Demotion
 
