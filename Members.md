@@ -4,7 +4,7 @@
 
 ## Demotion
 
-(insert something about being inactive dropping your role)
+In order to combat stagnation members can be demoted if they are inactive for long periods of time. (insert requirements for demotion).
 
 ## Roles
 
