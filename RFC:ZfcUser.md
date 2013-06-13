@@ -13,15 +13,15 @@ RFC Author(s): [Gary Hockin](https://github.com/Spabby), [Kyle Spraggs](https://
 
 ## Overview
 
-ZfcUser it not being maintained despite its wide adoption rate because no core members have stepped up to take over maintenance. The primary reasons for this, it seems, is due to the existing architecture, lack of tests, the tight coupling with ``Zend\Db``, and the inability to make backwards compatible breaks. 
+Since ZfcUser has been published, it has been used by many people with many different requirements than originally scoped. As a result PRs have been received that extend the functionality of module in a variety of ways and there's no clear route to getting these features accepted.
 
-This RFC outlines the idea to release a new version (probably version 2.0) of ZfcUser rewritten entirely, so that the core architecture can be changed, and BC breaks introduced. 
+This RFC outlines the idea to develop version 2.0 of ZfcUser which takes into account the required features and flexibility of installing them as discussed in various issues and PRs. It is suggested that it would be easier to do this if B/C breaks are introduced which is why the major version number change is required.
 
-The existing ZfcUser module would continue to exist in an unmaintained state.
+ZfcUser 1.0 would continue to exist and be supported.
 
 ## Current ZfcUser
 
-It's proposed that the current ZfcUser (and it's dependencies) are "released" as a 1.0.0 tag with only existing pull requests that fix bugs merged. Existing pull requests that extend functionality are refused with the explanation that the project is being "mothballed", and inviting the contributors to apply the functionality to the new project. Existing users of ZfcUser will be encouraged to restrict their version to 1.0.* using Composer (or similar dependency managers).
+It's proposed that the current ZfcUser (and it's dependencies) are branched to 1.0 and a 1.0.0 release is made. Existing users of ZfcUser will be encouraged to restrict their version to 1.*.* using Composer (or similar dependency managers). The PR queue will be handled as per the [PR Queue Handling](https://github.com/ZF-Commons/ZF-Commons/wiki/ZfcUser-1.0-to-2.0-PR-queue-handling) document.
 
 ## ZfcUser2
 
