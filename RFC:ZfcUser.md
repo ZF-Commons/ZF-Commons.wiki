@@ -13,7 +13,7 @@ RFC Author(s): [Gary Hockin](https://github.com/Spabby), [Kyle Spraggs](https://
 
 ## Overview
 
-Since ZfcUser has been published, it has been used by many people with many different requirements than originally scoped. As a result PRs have been received that extend the functionality of module in a variety of ways and there's no clear route to getting these features accepted.
+Since [ZfcUser](https://github.com/ZF-Commons/ZfcUser) has been published, it has been used by many people with many different requirements than originally scoped. As a result PRs have been received that extend the functionality of module in a variety of ways and there's no clear route to getting these features accepted.
 
 This RFC outlines the idea to develop version 2.0 of ZfcUser which takes into account the required features and flexibility of installing them as discussed in various issues and PRs. It is suggested that it would be easier to do this if B/C breaks are introduced which is why the major version number change is required.
 
