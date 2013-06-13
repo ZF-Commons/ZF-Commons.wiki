@@ -1,4 +1,4 @@
-# ZF-Commons Wiki
+## ZF-Commons Wiki
 
 ## Organization
 * [Members](https://github.com/ZF-Commons/ZF-Commons/wiki/Members)
