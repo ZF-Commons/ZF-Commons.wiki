@@ -39,7 +39,8 @@ An example of the extension modules we imagine being supplied at launch are:
 ## Votes
 
 * Kyle Spraggs: +1
-* Gary Hockin: + 1
+* Gary Hockin: +1
+* Rob Allen: +1
 
 ## Comments
 
