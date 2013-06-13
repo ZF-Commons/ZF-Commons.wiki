@@ -27,6 +27,7 @@ Current voting members are:
 * [Kyle Spraggs](https://github.com/SpiffyJr)
 * [Rob Allen](https://github.com/akrabat)
 * [Evan Coury](https://github.com/EvanDotPro)
+* [Ryan Mauger](https://github.com/Bittarman)
 * [Gary Hockin](https://github.com/Spabby)
 
 ### Maintainers
