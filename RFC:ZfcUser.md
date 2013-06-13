@@ -19,11 +19,11 @@ This RFC outlines the idea to develop version 2.0 of ZfcUser which takes into ac
 
 ZfcUser 1.0 would continue to exist and be supported.
 
-## Current ZfcUser
+## ZfcUser 1
 
-It's proposed that the current ZfcUser (and it's dependencies) are branched to 1.0 and a 1.0.0 release is made. Existing users of ZfcUser will be encouraged to restrict their version to 1.*.* using Composer (or similar dependency managers). The PR queue will be handled as per the [PR Queue Handling](https://github.com/ZF-Commons/ZF-Commons/wiki/ZfcUser-1.0-to-2.0-PR-queue-handling) document.
+It's proposed that the current ZfcUser (and it's dependencies) are branched to 1.0 and a new tag release is made. Existing users of ZfcUser will be encouraged to restrict their version to 1.*.* using Composer (or similar dependency managers). The PR queue will be handled as per the [PR Queue Handling](https://github.com/ZF-Commons/ZF-Commons/wiki/ZfcUser-1.0-to-2.0-PR-queue-handling) document.
 
-## ZfcUser2
+## ZfcUser 2
 
 The new module would be split into many more modules to allow any user to only install and maintain the code the actually need to re-use. The base module (ZfcUser) should consist only of interfaces, services, and any required assets (chain adapter, hashing strategies, controller, etc).
 
