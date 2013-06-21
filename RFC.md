@@ -6,7 +6,7 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 ## Voting RFCs
 
-* **[ZfcUser 2.0](https://github.com/ZF-Commons/ZF-Commons/wiki/RFC:ZfcUser)** - This RFC proposes a BC breaking second iteration of ZfcUser
+None.
 
 ## Pending RFCs
 
@@ -14,7 +14,7 @@ None.
 
 ## Accepted RFCs
 
-None.
+* **[ZfcUser 2.0](https://github.com/ZF-Commons/ZF-Commons/wiki/RFC:ZfcUser)** - This RFC proposes a BC breaking second iteration of ZfcUser
 
 ## Declined
 
