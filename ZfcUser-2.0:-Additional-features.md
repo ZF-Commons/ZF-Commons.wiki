@@ -2,6 +2,13 @@
 
 Below is a list of additional features needing added to ZfcUser 2.0 or via an extension module per the PR queue cleanup.
 
+## ZfcUser Base
 * https://github.com/ZF-Commons/ZfcUser/pull/124.
 * Built-in translation.
+
+## ZfcUserZendDb
+* Make sure fields are customizable (https://github.com/ZF-Commons/ZfcUser/pull/174).
+
+## Additional Functionality
 * Impersonating a user - ZfcUserImpersonate??
+
