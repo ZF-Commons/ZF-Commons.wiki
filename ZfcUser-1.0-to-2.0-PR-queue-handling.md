@@ -11,3 +11,6 @@ Pull requests will be reviewed based on the following criteria:
 * Pull requests which are outside the scope of ZfcUser 1.0 and could be implemented as a separate extension module will be closed. 
 * Pull requests which are feature candidates for ZfcUser 2.0 will be merged to 1.0 and added to 2.0.
 * Bug and security pull requests will continue to be accepted for the lifetime of 1.0.
+
+### Note
+The current ZfcUser issue queue is rather large so after responding to an issue it will be closed. This is done so in order to clean up the queue and determine which issues are still active. If you still have comments or questions please reopen the issue!
