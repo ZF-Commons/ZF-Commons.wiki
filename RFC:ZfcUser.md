@@ -42,6 +42,7 @@ An example of the extension modules we imagine being supplied at launch are:
 * Gary Hockin: +1
 * Rob Allen: +1
 * Ryan Mauger: +1
+* Evan Coury: +1
 
 ## Comments
 
