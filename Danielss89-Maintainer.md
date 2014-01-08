@@ -1,6 +1,6 @@
 Make Danielss89 a maintainer
 
-### Votes - Voting has not yet begun
+### Votes - Voting has begun
 Rob Allen - No Vote   
 Ryan Mauger - No Vote   
 Ben Scholzen - No Vote   
