@@ -1,7 +1,6 @@
 Make Danielss89(Daniel Strøm) a maintainer
 
-### Votes - Voting has begun
-* [Matthew Weier O'Phinney](https://github.com/weierophinney) - No Vote   
+### Votes - Voting has begun 
 * [Kyle Spraggs](https://github.com/SpiffyJr) - No vote   
 * [Rob Allen](https://github.com/akrabat) - No vote   
 * [Evan Coury](https://github.com/EvanDotPro) - Yes   
