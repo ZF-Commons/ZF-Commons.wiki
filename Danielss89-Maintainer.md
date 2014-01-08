@@ -6,4 +6,4 @@ Make Danielss89 a maintainer
 * [Rob Allen](https://github.com/akrabat) - No vote   
 * [Evan Coury](https://github.com/EvanDotPro) - Yes   
 * [Ryan Mauger](https://github.com/Bittarman) - No vote   
-* [Gary Hockin](https://github.com/Spabby) - No vote   
+* [Gary Hockin](https://github.com/Spabby) - Yes
