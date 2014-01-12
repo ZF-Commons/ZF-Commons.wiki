@@ -1,6 +1,6 @@
 Make Danielss89(Daniel Strøm) a maintainer
 
-### Votes - Voting has begun 
+### Votes - Voting has ended, result: Yes 
 * [Kyle Spraggs](https://github.com/SpiffyJr) - Yes
 * [Rob Allen](https://github.com/akrabat) - Yes   
 * [Evan Coury](https://github.com/EvanDotPro) - Yes   
