@@ -32,11 +32,12 @@ Current voting members are:
 
 ### Maintainers
 
-Maintainers are those who who actively submit, merge, and review pull requests. Maintainers should **not** merge their own pull requests but are free to merge other voting members, maintainers, and contributors.
+Maintainers are those who actively submit, merge, and review pull requests. Maintainers should **not** merge their own pull requests, but are free to merge other voting members, maintainers, and contributors.
 
 Maintainers are elected based on majority vote from voting members.
 
 Current maintainers member(s):
+* [Daniel Strøm](https://github.com/Danielss89)
 
 ### Contributors
 
