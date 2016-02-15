@@ -12,4 +12,4 @@ Vote:
 * Rob Allen
 * Evan Coury
 * Ryan Mauger
-* Gary Hockin
+* Gary Hockin :+1:
