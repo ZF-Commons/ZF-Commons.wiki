@@ -8,7 +8,7 @@ Hello I candidate myself as maintainer for:
 In first because I am already following integration between doctrine and ZF and this thing could helps to decrease the effort on this 2 integrations.
 
 Vote:
-* Kyle Spraggs
+* Kyle Spraggs :+1:
 * Rob Allen :+1: 
 * Evan Coury
 * Ryan Mauger
