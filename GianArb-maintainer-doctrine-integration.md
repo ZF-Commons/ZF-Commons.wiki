@@ -9,7 +9,7 @@ In first because I am already following integration between doctrine and ZF and 
 
 Vote:
 * Kyle Spraggs
-* Rob Allen
+* Rob Allen :+1: 
 * Evan Coury
 * Ryan Mauger
 * Gary Hockin :+1:
